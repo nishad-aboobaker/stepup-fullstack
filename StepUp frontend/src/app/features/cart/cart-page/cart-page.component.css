@@ -1,0 +1,216 @@
+.cart-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.cart-title {
+  font-size: 28px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.cart-content {
+  display: flex;
+  gap: 20px;
+}
+
+/* ✅ LEFT SIDE - ITEMS */
+.cart-items {
+  width: 70%;
+}
+
+.cart-item {
+  display: flex;
+  gap: 15px;
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.item-image {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.item-info h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.item-price {
+  margin: 5px 0 10px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #444;
+}
+
+/* ✅ Quantity Buttons */
+.qty-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.qty-controls button {
+  width: 28px;
+  height: 28px;
+  border-radius: 5px;
+  background: #e0e0e0;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.qty-controls span {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.remove-btn {
+  margin-top: 10px;
+  background: transparent;
+  border: none;
+  color: #d9534f;
+  cursor: pointer;
+  font-size: 14px;
+  text-decoration: underline;
+}
+
+/* ✅ RIGHT SIDE - SUMMARY */
+.cart-summary {
+  width: 30%;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  height: fit-content;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.cart-summary h2 {
+  margin-bottom: 15px;
+  font-size: 22px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.summary-row.total {
+  font-weight: bold;
+  margin-top: 15px;
+  font-size: 18px;
+}
+
+.checkout-btn {
+  width: 100%;
+  background: #000;
+  color: #fff;
+  padding: 12px;
+  border: none;
+  margin-top: 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* ✅ Empty Cart */
+.empty-cart {
+  text-align: center;
+  padding: 40px;
+}
+
+.empty-cart img {
+  width: 150px;
+  opacity: 0.8;
+}
+
+.shop-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 20px;
+  background: black;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+/* Modal Styles */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-dialog {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+}
+
+.modal-dialog h3 {
+  margin: 0 0 15px;
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+}
+
+.modal-dialog p {
+  margin: 0 0 25px;
+  font-size: 16px;
+  color: #666;
+  line-height: 1.5;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.cancel-btn,
+.confirm-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.cancel-btn {
+  background: #f0f0f0;
+  color: #333;
+}
+
+.cancel-btn:hover {
+  background: #e0e0e0;
+}
+
+.confirm-btn {
+  background: #d9534f;
+  color: white;
+}
+
+.confirm-btn:hover {
+  background: #c9302c;
+}

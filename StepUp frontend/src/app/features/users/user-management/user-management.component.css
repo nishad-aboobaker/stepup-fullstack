@@ -1,0 +1,111 @@
+.dashboard-container {
+  display: flex;
+  height: 100vh;
+}
+
+.main-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.dashboard-header {
+  background-color: #fff;
+  padding: 1em 2em;
+  border-bottom: 1px solid #e0e0e0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-header h1 {
+  margin: 0;
+  font-size: 1.8em;
+  font-weight: 600;
+  color: #212529;
+}
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+  background-color: #f8f9fa;
+  overflow-y: auto;
+}
+
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.user-table th,
+.user-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.user-table th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+  color: #495057;
+}
+
+.user-table tbody tr:hover {
+  background-color: #f1f3f4;
+}
+
+.action-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9em;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.block-btn {
+  background-color: #dc3545;
+  color: #fff;
+}
+
+.block-btn:hover {
+  background-color: #c82333;
+}
+
+.unblock-btn {
+  background-color: #28a745;
+  color: #fff;
+}
+
+.unblock-btn:hover {
+  background-color: #218838;
+}
+
+.view-btn {
+  background-color: #007bff;
+  color: #fff;
+  margin-right: 5px;
+}
+
+.view-btn:hover {
+  background-color: #0056b3;
+}
+
+@media (max-width: 768px) {
+  .dashboard-container {
+    flex-direction: column;
+  }
+
+  .main-content {
+    padding: 10px;
+  }
+
+  .user-table th,
+  .user-table td {
+    padding: 8px 10px;
+    font-size: 0.9em;
+  }
+}

@@ -1,0 +1,188 @@
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff;
+  padding: 1em 5em;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.logo a {
+  font-size: 1.8em;
+  font-weight: 600;
+  color: #212529;
+  text-decoration: none;
+}
+
+.categories {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 3em;
+}
+
+.categories a {
+  color: #495057;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.categories a:hover {
+  color: #000;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 2em;
+}
+
+.icon-link {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.icon-link svg {
+  color: #495057;
+  transition: color 0.3s;
+}
+
+.icon-link:hover svg {
+  color: #000;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background-color: #dc3545;
+  color: #fff;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75em;
+  font-weight: bold;
+  z-index: 1;
+}
+
+.login-button {
+  background-color: transparent;
+  border: 2px solid #495057;
+  color: #495057;
+  padding: 0.5em 1.5em;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.login-button:hover {
+  background-color: #495057;
+  color: #fff;
+}
+
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5em;
+  color: #495057;
+  transition: color 0.3s;
+}
+
+.hamburger:hover {
+  color: #000;
+}
+
+.categories-container {
+  display: block;
+}
+
+.actions-mobile {
+  display: none;
+}
+
+@media screen and (max-width: 768px) {
+  nav {
+    position: relative;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 1em 2em;
+    gap: 1em;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .categories-container {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #fff;
+    border-bottom: 1px solid #e0e0e0;
+    display: none;
+    z-index: 1000;
+  }
+
+  .categories-container.open {
+    display: block;
+  }
+
+  .categories {
+    flex-direction: column;
+    gap: 0;
+    margin: 0;
+    padding: 1em 2em;
+  }
+
+  .categories li {
+    list-style: none;
+    padding: 0.5em 0;
+  }
+
+  .categories a {
+    display: block;
+    padding: 0.5em 0;
+  }
+
+  .actions {
+    display: none;
+  }
+
+  .actions-mobile {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    margin: 0;
+    padding: 1em 2em;
+  }
+
+  .actions-mobile .icon-link {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    padding: 0.5em 0;
+    color: #495057;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+  }
+
+  .actions-mobile .icon-link:hover {
+    color: #000;
+  }
+
+  .actions-mobile .login-button {
+    margin-top: 0.5em;
+    align-self: flex-start;
+  }
+}

@@ -1,0 +1,116 @@
+<app-navbar></app-navbar>
+<div class="hero-container">
+  <div class="hero-text">
+    <h1>Step Into<br />Your Style</h1>
+    <p>
+      Discover the perfect pair of shoes that match your lifestyle. Premium
+      quality, modern designs, unbeatable comfort.
+    </p>
+    <div class="hero-buttons">
+      <a class="shop-now" routerLink="/products">Shop Now</a>
+      <a class="view-collection" routerLink="/products">View Collection</a>
+    </div>
+  </div>
+  <div class="hero-image">
+    <img src="../../../assets/images/hero.jpeg" alt="Stylish sneaker" />
+  </div>
+</div>
+
+<div class="shop-by-category">
+  <h2>Shop by Category</h2>
+  <p>Find your perfect fit in our curated collections</p>
+  <div class="category-container">
+    <div class="category-card" routerLink="/products/men">
+      <img src="../../../assets/images/men.jpeg" alt="Men's Shoes" />
+      <div class="category-info">
+        <h3>Men's</h3>
+        <!-- <p>245 Products</p> -->
+      </div>
+    </div>
+    <div class="category-card" routerLink="/products/women">
+      <img src="../../../assets/images/women.jpeg" alt="Women's Shoes" />
+      <div class="category-info">
+        <h3>Women's</h3>
+        <!-- <p>312 Products</p> -->
+      </div>
+    </div>
+    <div class="category-card" routerLink="/products/kids">
+      <img src="../../../assets/images/kids.jpeg" alt="Kids' Shoes" />
+      <div class="category-info">
+        <h3>Kids</h3>
+        <!-- <p>189 Products</p> -->
+      </div>
+    </div>
+    <div class="category-card" routerLink="/products/sports">
+      <img src="../../../assets/images/sports.jpeg" alt="Sports Shoes" />
+      <div class="category-info">
+        <h3>Sports</h3>
+        <!-- <p>156 Products</p> -->
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="featured-products">
+  <h2>Featured Products</h2>
+  <p>Our most popular picks this season</p>
+  <div class="product-container">
+    <div class="product-card">
+      <img src="../../../assets/images/product1.jpeg" alt="Air Max Pro" />
+      <div class="product-info">
+        <p class="product-category">RUNNING</p>
+        <h3>Air Max Pro</h3>
+        <div class="rating">
+          <span>⭐ 4.5</span>
+        </div>
+        <div class="price-add">
+          <p class="price">$129.99</p>
+          <button class="add-to-cart">🛒 Add</button>
+        </div>
+      </div>
+    </div>
+    <div class="product-card">
+      <img src="../../../assets/images/product2.jpeg" alt="Urban Runner" />
+      <div class="product-info">
+        <p class="product-category">CASUAL</p>
+        <h3>Urban Runner</h3>
+        <div class="rating">
+          <span>⭐ 4.8</span>
+        </div>
+        <div class="price-add">
+          <p class="price">$99.99</p>
+          <button class="add-to-cart">🛒 Add</button>
+        </div>
+      </div>
+    </div>
+    <div class="product-card">
+      <img src="../../../assets/images/product3.jpeg" alt="Speed Elite" />
+      <div class="product-info">
+        <p class="product-category">ATHLETIC</p>
+        <h3>Speed Elite</h3>
+        <div class="rating">
+          <span>⭐ 4.7</span>
+        </div>
+        <div class="price-add">
+          <p class="price">$149.99</p>
+          <button class="add-to-cart">🛒 Add</button>
+        </div>
+      </div>
+    </div>
+    <div class="product-card">
+      <img src="../../../assets/images/product4.jpeg" alt="Cloud Walker" />
+      <div class="product-info">
+        <p class="product-category">COMFORT</p>
+        <h3>Cloud Walker</h3>
+        <div class="rating">
+          <span>⭐ 4.6</span>
+        </div>
+        <div class="price-add">
+          <p class="price">$119.99</p>
+          <button class="add-to-cart">🛒 Add</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<app-footer></app-footer>

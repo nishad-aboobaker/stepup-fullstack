@@ -1,0 +1,97 @@
+.sidenav {
+  width: 250px;
+  background-color: #fff;
+  color: #212529;
+  padding: 20px;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+  border-right: 1px solid #e0e0e0;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.sidenav h2 {
+  margin-bottom: 30px;
+  font-size: 1.5em;
+  text-align: center;
+  font-weight: 600;
+  color: #212529;
+}
+
+.sidenav ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.sidenav li {
+  margin-bottom: 10px;
+}
+
+.sidenav a {
+  color: #495057;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 15px;
+  border-radius: 8px;
+  transition: all 0.3s;
+  font-weight: 500;
+}
+
+.sidenav a:hover {
+  background-color: #f8f9fa;
+  color: #000;
+}
+
+.sidenav a.active {
+  background-color: #e9ecef;
+  color: #000;
+  font-weight: 600;
+}
+
+.sidenav a svg {
+  flex-shrink: 0;
+}
+
+.logout-btn {
+  position: absolute;
+  width: 250px;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  color: #495057;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 15px;
+  border-radius: 8px;
+  transition: all 0.3s;
+  font-weight: 500;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background-color: #f8f9fa;
+  color: #000;
+}
+
+.logout-btn svg {
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .sidenav {
+    width: 100%;
+    height: auto;
+    border-right: none;
+    border-bottom: 1px solid #e0e0e0;
+  }
+
+  .logout-btn {
+    position: static;
+    margin-top: 20px;
+  }
+}
