@@ -1,0 +1,50 @@
+<div class="dashboard-container">
+  <app-sidenav></app-sidenav>
+  <div class="main-section">
+    <header class="dashboard-header">
+      <h1>User Management</h1>
+    </header>
+    <main class="main-content">
+      <div class="user-list">
+        <div *ngIf="loading" class="loading-message">
+          <p>Loading users...</p>
+        </div>
+        <table class="user-table" *ngIf="!loading && users.length > 0">
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Role</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngFor="let user of users">
+              <td>{{ user.name }}</td>
+              <td>{{ user.email }}</td>
+              <td>{{ user.role }}</td>
+              <td>
+                <span [class.blocked]="user.isBlocked" [class.active]="!user.isBlocked">
+                  {{ user.isBlocked ? "Blocked" : "Active" }}
+                </span>
+              </td>
+              <td>
+                <button class="action-btn view-btn" (click)="viewUser(user)">
+                  View
+                </button>
+                <button class="action-btn" [class.block-btn]="!user.isBlocked" [class.unblock-btn]="user.isBlocked"
+                  (click)="toggleBlock(user)" *ngIf="user.role !== 'admin'">
+                  {{ user.isBlocked ? "Unblock" : "Block" }}
+                </button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <div *ngIf="!loading && users.length === 0" class="no-users">
+          <p>No users found.</p>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>

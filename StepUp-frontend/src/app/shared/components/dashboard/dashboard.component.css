@@ -1,0 +1,416 @@
+/* Dashboard component styles - Minimal Flat Design */
+.dashboard-container {
+  display: flex;
+  height: 100vh;
+}
+
+.main-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.dashboard-header {
+  background-color: #fff;
+  padding: 1.5em 2em;
+  border-bottom: 1px solid #e0e0e0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.dashboard-header h1 {
+  margin: 0;
+  font-size: 1.8em;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.main-content {
+  flex: 1;
+  padding: 24px;
+  background-color: #f5f6fa;
+  overflow-y: auto;
+}
+
+.analytics-section {
+  margin-bottom: 30px;
+}
+
+.analytics-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.analytics-header h2 {
+  font-size: 1.5em;
+  margin: 0;
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.filters {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.filter-group label {
+  font-weight: 500;
+  color: #5a6c7d;
+  font-size: 0.875em;
+}
+
+.filter-select {
+  padding: 8px 12px;
+  border: 1px solid #d1d8e0;
+  border-radius: 6px;
+  background-color: #fff;
+  font-size: 0.9em;
+  color: #2c3e50;
+  min-width: 120px;
+  transition: border-color 0.2s ease;
+}
+
+.filter-select:focus {
+  outline: 0;
+  border-color: #3498db;
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+}
+
+.stats-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.stats-section h3 {
+  font-size: 1.2em;
+  margin: 0 0 16px 0;
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.stat-card {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border-left: 4px solid;
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.12);
+}
+
+/* Flat color scheme - no gradients */
+.revenue-card {
+  border-left-color: #3498db;
+}
+
+.sales-card {
+  border-left-color: #2ecc71;
+}
+
+.pending-card {
+  border-left-color: #f39c12;
+}
+
+.shipped-card {
+  border-left-color: #3498db;
+}
+
+.delivered-card {
+  border-left-color: #27ae60;
+}
+
+.cancelled-card {
+  border-left-color: #e74c3c;
+}
+
+.monthly-revenue-card {
+  border-left-color: #3498db;
+}
+
+.monthly-sales-card {
+  border-left-color: #2ecc71;
+}
+
+.monthly-pending-card {
+  border-left-color: #f39c12;
+}
+
+.monthly-shipped-card {
+  border-left-color: #3498db;
+}
+
+.monthly-delivered-card {
+  border-left-color: #27ae60;
+}
+
+.monthly-cancelled-card {
+  border-left-color: #e74c3c;
+}
+
+.stat-icon {
+  font-size: 2.5em;
+  opacity: 0.85;
+}
+
+.revenue-card .stat-icon {
+  color: #3498db;
+}
+
+.sales-card .stat-icon {
+  color: #2ecc71;
+}
+
+.pending-card .stat-icon {
+  color: #f39c12;
+}
+
+.shipped-card .stat-icon {
+  color: #3498db;
+}
+
+.delivered-card .stat-icon {
+  color: #27ae60;
+}
+
+.cancelled-card .stat-icon {
+  color: #e74c3c;
+}
+
+.monthly-revenue-card .stat-icon {
+  color: #3498db;
+}
+
+.monthly-sales-card .stat-icon {
+  color: #2ecc71;
+}
+
+.monthly-pending-card .stat-icon {
+  color: #f39c12;
+}
+
+.monthly-shipped-card .stat-icon {
+  color: #3498db;
+}
+
+.monthly-delivered-card .stat-icon {
+  color: #27ae60;
+}
+
+.monthly-cancelled-card .stat-icon {
+  color: #e74c3c;
+}
+
+.stat-content {
+  flex: 1;
+}
+
+.stat-card h3 {
+  margin: 0 0 8px 0;
+  font-size: 0.95em;
+  font-weight: 500;
+  color: #5a6c7d;
+}
+
+.stat-value {
+  font-size: 2em;
+  font-weight: 700;
+  margin: 0;
+  color: #2c3e50;
+}
+
+/* Charts Section */
+.charts-section {
+  margin-top: 32px;
+}
+
+.charts-section h2 {
+  font-size: 1.5em;
+  margin-bottom: 20px;
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.charts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 24px;
+}
+
+.chart-container {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+  padding: 24px;
+  transition: all 0.2s ease;
+}
+
+.chart-container:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.12);
+}
+
+.chart-container h3 {
+  margin: 0 0 20px 0;
+  font-size: 1.1em;
+  color: #2c3e50;
+  text-align: center;
+  font-weight: 600;
+}
+
+.chart-placeholder {
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Bar Chart */
+.bar-chart {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+  width: 100%;
+  height: 200px;
+  margin-bottom: 20px;
+}
+
+.bar {
+  width: 30px;
+  background: #3498db;
+  border-radius: 4px 4px 0 0;
+  transition: all 0.2s ease;
+}
+
+.bar:hover {
+  opacity: 0.8;
+}
+
+.chart-labels {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  font-size: 0.875em;
+  color: #5a6c7d;
+  font-weight: 500;
+}
+
+/* Pie Chart */
+.pie-chart {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.chart-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9em;
+  color: #2c3e50;
+  font-weight: 500;
+}
+
+.legend-color {
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+}
+
+@media (max-width: 768px) {
+  .dashboard-container {
+    flex-direction: column;
+  }
+
+  .dashboard-header {
+    padding: 1em;
+  }
+
+  .main-content {
+    padding: 16px;
+  }
+
+  .analytics-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .filters {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .filter-group {
+    flex: 1;
+    min-width: 100px;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-card {
+    padding: 16px;
+  }
+
+  .stat-icon {
+    font-size: 2em;
+  }
+
+  .stat-value {
+    font-size: 1.6em;
+  }
+
+  .charts-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .chart-container {
+    padding: 20px;
+  }
+
+  .bar-chart {
+    height: 150px;
+  }
+
+  .bar {
+    width: 20px;
+  }
+
+  .pie-chart {
+    width: 120px;
+    height: 120px;
+  }
+}

@@ -1,0 +1,69 @@
+<div class="dashboard-container">
+  <app-sidenav></app-sidenav>
+  <div class="main-section">
+    <header class="dashboard-header">
+      <h1>Product Management</h1>
+      <button class="create-btn" (click)="createProduct()">Add Product</button>
+    </header>
+    <main class="main-content">
+      <div class="product-list">
+        <table class="product-table">
+          <thead>
+            <tr>
+              <th>Thumbnail</th>
+              <th>ID</th>
+              <th>Name</th>
+              <th>Brand</th>
+              <th>Category</th>
+              <th>Price</th>
+              <th>Stock</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngFor="let product of paginatedProducts">
+              <td>
+                <img [src]="getImageUrl(product.thumbnail)" alt="Product Image" class="product-thumbnail" />
+              </td>
+              <td>{{ product._id }}</td>
+              <td>{{ product.name }}</td>
+              <td>{{ product.brand }}</td>
+              <td>{{ product.category }}</td>
+              <td>{{ product.price | currency }}</td>
+              <td>{{ product.stock }}</td>
+              <td>
+                <button class="action-btn edit-btn" (click)="editProduct(product)">
+                  Edit
+                </button>
+                <button class="action-btn delete-btn" (click)="deleteProduct(product)">
+                  Delete
+                </button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+
+        <!-- Pagination Controls -->
+        <div class="pagination" *ngIf="totalPages > 1">
+          <button class="pagination-btn" [disabled]="currentPage === 1" (click)="previousPage()">
+            Previous
+          </button>
+
+          <span *ngFor="let page of getPages()" class="pagination-page" [class.active]="page === currentPage"
+            (click)="goToPage(page)">
+            {{ page }}
+          </span>
+
+          <button class="pagination-btn" [disabled]="currentPage === totalPages" (click)="nextPage()">
+            Next
+          </button>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<!-- Confirmation Modal -->
+<app-confirmation-modal [isVisible]="showDeleteModal" title="Delete Product"
+  message="Are you sure you want to delete this product?" (confirmed)="confirmDelete()" (cancelled)="cancelDelete()">
+</app-confirmation-modal>

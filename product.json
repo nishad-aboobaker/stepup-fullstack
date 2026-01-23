@@ -1,0 +1,482 @@
+[
+  {
+    "name": "Classic Leather Loafers",
+    "brand": "Urban Outfitters",
+    "category": "men",
+    "description": "A timeless classic, these loafers are crafted from genuine leather and feature a stylish, modern fit. Perfect for any occasion, offering both comfort and durability.",
+    "rating": 4.5,
+    "price": 189.99,
+    "stock": 15,
+    "thumbnail": "assets/images/1.jpg"
+  },
+  {
+    "name": "Air Zoom Pegasus",
+    "brand": "Nike",
+    "category": "sports",
+    "description": "Engineered for performance, these running shoes provide excellent cushioning and support. The lightweight design and breathable mesh upper make them ideal for long-distance runs.",
+    "rating": 4.8,
+    "price": 120,
+    "stock": 30,
+    "thumbnail": "assets/images/2.jpg"
+  },
+  {
+    "name": "Floral Print Espadrilles",
+    "brand": "Zara",
+    "category": "women",
+    "description": "Embrace the summer with these beautiful floral espadrilles. Made from lightweight canvas, they feature a flattering silhouette and a vibrant print.",
+    "rating": 4.6,
+    "price": 69.9,
+    "stock": 25,
+    "thumbnail": "assets/images/3.jpg"
+  },
+  {
+    "name": "Light-Up Graphic Sneakers",
+    "brand": "Gap",
+    "category": "kids",
+    "description": "Fun light-up sneakers made from durable materials, perfect for everyday play.",
+    "rating": 4.2,
+    "price": 39.99,
+    "stock": 50,
+    "thumbnail": "assets/images/4.jpg"
+  },
+  {
+    "name": "Cap-Toe Oxford Shoes",
+    "brand": "Hugo Boss",
+    "category": "men",
+    "description": "Impeccably crafted formal Oxfords made from premium calfskin leather.",
+    "rating": 4.9,
+    "price": 398,
+    "stock": 10,
+    "thumbnail": "assets/images/5.jpg"
+  },
+  {
+    "name": "Blissfeel Training Shoes",
+    "brand": "Lululemon",
+    "category": "women",
+    "description": "High-performance training shoes designed for comfort, flexibility, and durability.",
+    "rating": 4.9,
+    "price": 148,
+    "stock": 40,
+    "thumbnail": "assets/images/6.jpg"
+  },
+  {
+    "name": "Canvas High-Top Sneakers",
+    "brand": "Levi's",
+    "category": "kids",
+    "description": "Durable and stylish canvas high-tops perfect for school or play.",
+    "rating": 4.7,
+    "price": 49.5,
+    "stock": 35,
+    "thumbnail": "assets/images/7.jpg"
+  },
+  {
+    "name": "Ultraboost 1.0 Shoes",
+    "brand": "Adidas",
+    "category": "sports",
+    "description": "BOOST midsole provides exceptional energy return for running or casual wear.",
+    "rating": 4.6,
+    "price": 180,
+    "stock": 20,
+    "thumbnail": "assets/images/8.jpg"
+  },
+  {
+    "name": "Crystal-Embellished Stilettos",
+    "brand": "Vera Wang",
+    "category": "women",
+    "description": "Elegant evening stilettos featuring intricate crystal embellishments.",
+    "rating": 5,
+    "price": 850,
+    "stock": 5,
+    "thumbnail": "assets/images/9.jpg"
+  },
+  {
+    "name": "Suede Classic Sneakers",
+    "brand": "Puma",
+    "category": "kids",
+    "description": "Stylish suede sneakers with cushioned insoles for active kids.",
+    "rating": 4.4,
+    "price": 55,
+    "stock": 60,
+    "thumbnail": "assets/images/10.jpg"
+  },
+  {
+    "name": "Canvas Deck Shoes",
+    "brand": "Tommy Hilfiger",
+    "category": "men",
+    "description": "Versatile canvas deck shoes with classic boat-shoe styling.",
+    "rating": 4.4,
+    "price": 79.5,
+    "stock": 22,
+    "thumbnail": "assets/images/11.jpg"
+  },
+  {
+    "name": "Jet Set Logo Sneakers",
+    "brand": "Michael Kors",
+    "category": "women",
+    "description": "Logo-print sneakers with gold-tone hardware and modern silhouette.",
+    "rating": 4.8,
+    "price": 165,
+    "stock": 18,
+    "thumbnail": "assets/images/12.jpg"
+  },
+  {
+    "name": "Cozy Critter Slippers",
+    "brand": "Carter's",
+    "category": "kids",
+    "description": "Ultra-soft plush slippers with adorable 3D animal designs.",
+    "rating": 4.7,
+    "price": 24.99,
+    "stock": 45,
+    "thumbnail": "assets/images/13.jpg"
+  },
+  {
+    "name": "HOVR Phantom Running Shoes",
+    "brand": "Under Armour",
+    "category": "sports",
+    "description": "HOVR cushioning provides zero-gravity feel and impact reduction.",
+    "rating": 4.7,
+    "price": 140,
+    "stock": 28,
+    "thumbnail": "assets/images/14.jpg"
+  },
+  {
+    "name": "Classic Check Rain Boots",
+    "brand": "Burberry",
+    "category": "women",
+    "description": "Waterproof rain boots featuring the iconic Burberry check pattern.",
+    "rating": 4.9,
+    "price": 420,
+    "stock": 8,
+    "thumbnail": "assets/images/15.jpg"
+  },
+  {
+    "name": "Killshot 2 Sneakers",
+    "brand": "J.Crew",
+    "category": "men",
+    "description": "Retro-inspired sneakers with leather and suede construction.",
+    "rating": 4.5,
+    "price": 98,
+    "stock": 32,
+    "thumbnail": "assets/images/16.jpg"
+  },
+  {
+    "name": "Original Tall Rain Boots",
+    "brand": "Hunter",
+    "category": "kids",
+    "description": "Handcrafted waterproof boots with non-slip sole.",
+    "rating": 4.8,
+    "price": 65,
+    "stock": 40,
+    "thumbnail": "assets/images/17.jpg"
+  },
+  {
+    "name": "Classic Suede Moccasins",
+    "brand": "UGG",
+    "category": "women",
+    "description": "Classic suede moccasins with plush wool lining.",
+    "rating": 4.7,
+    "price": 100,
+    "stock": 35,
+    "thumbnail": "assets/images/18.jpg"
+  },
+  {
+    "name": "Leather Chukka Boots",
+    "brand": "Clarks",
+    "category": "men",
+    "description": "Classic suede chukka boots with crepe sole.",
+    "rating": 4.6,
+    "price": 150,
+    "stock": 20,
+    "thumbnail": "assets/images/19.jpg"
+  },
+  {
+    "name": "LEGO x Adidas Sneakers",
+    "brand": "Adidas",
+    "category": "kids",
+    "description": "Colorful LEGO-themed sneakers designed for fun and creativity.",
+    "rating": 4.9,
+    "price": 65,
+    "stock": 55,
+    "thumbnail": "assets/images/20.jpg"
+  },
+  {
+    "name": "Salutation Training Shoes",
+    "brand": "Athleta",
+    "category": "women",
+    "description": "Lightweight training shoes ideal for studio and gym workouts.",
+    "rating": 4.6,
+    "price": 129,
+    "stock": 38,
+    "thumbnail": "assets/images/21.jpg"
+  },
+  {
+    "name": "Moab Waterproof Hikers",
+    "brand": "Merrell",
+    "category": "men",
+    "description": "Durable waterproof hiking boots with rugged outsole.",
+    "rating": 4.8,
+    "price": 140,
+    "stock": 25,
+    "thumbnail": "assets/images/22.jpg"
+  },
+  {
+    "name": "Classic Old Skool Sneakers",
+    "brand": "Vans",
+    "category": "kids",
+    "description": "Durable sneakers designed for everyday school wear.",
+    "rating": 4.7,
+    "price": 45,
+    "stock": 50,
+    "thumbnail": "assets/images/23.jpg"
+  },
+  {
+    "name": "Heeled Leather Ankle Boots",
+    "brand": "Steve Madden",
+    "category": "women",
+    "description": "Premium leather ankle boots with flattering silhouette.",
+    "rating": 4.7,
+    "price": 139.95,
+    "stock": 30,
+    "thumbnail": "assets/images/24.jpg"
+  },
+  {
+    "name": "Vaughn Canvas Sneakers",
+    "brand": "Ralph Lauren",
+    "category": "men",
+    "description": "Classic preppy canvas sneakers with polo logo.",
+    "rating": 4.6,
+    "price": 75,
+    "stock": 40,
+    "thumbnail": "assets/images/25.jpg"
+  },
+  {
+    "name": "Waterproof Play Sandals",
+    "brand": "Keen",
+    "category": "kids",
+    "description": "Lightweight water sandals with adjustable straps.",
+    "rating": 4.9,
+    "price": 49.99,
+    "stock": 45,
+    "thumbnail": "assets/images/26.jpg"
+  },
+  {
+    "name": "Ghost 15 Running Shoes",
+    "brand": "Brooks",
+    "category": "sports",
+    "description": "Lightweight running shoes with DNA LOFT cushioning.",
+    "rating": 4.8,
+    "price": 140,
+    "stock": 33,
+    "thumbnail": "assets/images/27.jpg"
+  },
+  {
+    "name": "Ohana Leather Flip-Flops",
+    "brand": "OluKai",
+    "category": "men",
+    "description": "Water-resistant leather flip-flops with EVA midsole.",
+    "rating": 4.7,
+    "price": 75,
+    "stock": 28,
+    "thumbnail": "assets/images/28.jpg"
+  },
+  {
+    "name": "Chuck Taylor All-Stars",
+    "brand": "Converse",
+    "category": "kids",
+    "description": "Classic high-top sneakers for school and play.",
+    "rating": 4.6,
+    "price": 40,
+    "stock": 60,
+    "thumbnail": "assets/images/29.jpg"
+  },
+  {
+    "name": "Pointed-Toe Ballet Flats",
+    "brand": "Ann Taylor",
+    "category": "women",
+    "description": "Elegant ballet flats perfect for office wear.",
+    "rating": 4.5,
+    "price": 118,
+    "stock": 35,
+    "thumbnail": "assets/images/30.jpg"
+  },
+  {
+    "name": "Park Avenue Oxford Shoes",
+    "brand": "Allen Edmonds",
+    "category": "men",
+    "description": "Handcrafted premium calfskin leather dress shoes.",
+    "rating": 4.9,
+    "price": 395,
+    "stock": 15,
+    "thumbnail": "assets/images/31.jpg"
+  },
+  {
+    "name": "Classic Clogs (Kids)",
+    "brand": "Crocs",
+    "category": "kids",
+    "description": "Colorful clogs with comfortable footbed.",
+    "rating": 4.8,
+    "price": 39.99,
+    "stock": 25,
+    "thumbnail": "assets/images/32.jpg"
+  },
+  {
+    "name": "Adrenaline GTS 23",
+    "brand": "Brooks",
+    "category": "sports",
+    "description": "High-support running shoes for high-impact activities.",
+    "rating": 4.7,
+    "price": 140,
+    "stock": 42,
+    "thumbnail": "assets/images/33.jpg"
+  },
+  {
+    "name": "6-Inch Waterproof Boots",
+    "brand": "Timberland",
+    "category": "men",
+    "description": "Premium waterproof boots with rugged outsole.",
+    "rating": 4.8,
+    "price": 198,
+    "stock": 30,
+    "thumbnail": "assets/images/34.jpg"
+  },
+  {
+    "name": "Bashful Bunny Slippers",
+    "brand": "Jellycat",
+    "category": "kids",
+    "description": "Soft and cuddly bunny slippers for children.",
+    "rating": 4.9,
+    "price": 35,
+    "stock": 70,
+    "thumbnail": "assets/images/35.jpg"
+  },
+  {
+    "name": "Slingback Logo Pumps",
+    "brand": "Chanel",
+    "category": "women",
+    "description": "Iconic slingback pumps with cap-toe design.",
+    "rating": 4.9,
+    "price": 1150,
+    "stock": 22,
+    "thumbnail": "assets/images/36.jpg"
+  },
+  {
+    "name": "Leather Driving Moccasins",
+    "brand": "Tod's",
+    "category": "men",
+    "description": "Premium driving moccasins with rubber pebble sole.",
+    "rating": 4.7,
+    "price": 495,
+    "stock": 38,
+    "thumbnail": "assets/images/37.jpg"
+  },
+  {
+    "name": "Mini-Rider Skate Shoes",
+    "brand": "Vans",
+    "category": "kids",
+    "description": "Skate shoes with waffle sole for grip and stability.",
+    "rating": 4.8,
+    "price": 50,
+    "stock": 30,
+    "thumbnail": "assets/images/38.jpg"
+  },
+  {
+    "name": "Cashmere-Lined Loafers",
+    "brand": "Everlane",
+    "category": "women",
+    "description": "Luxury loafers with 100% cashmere lining.",
+    "rating": 4.8,
+    "price": 145,
+    "stock": 28,
+    "thumbnail": "assets/images/39.jpg"
+  },
+  {
+    "name": "Gel-Kayano 30",
+    "brand": "ASICS",
+    "category": "sports",
+    "description": "Stability running shoes with PureGEL cushioning.",
+    "rating": 4.9,
+    "price": 160,
+    "stock": 50,
+    "thumbnail": "assets/images/40.jpg"
+  },
+  {
+    "name": "Printed Slip-On Sneakers",
+    "brand": "TOMS",
+    "category": "kids",
+    "description": "Easy slip-on sneakers with playful prints.",
+    "rating": 4.9,
+    "price": 39.95,
+    "stock": 55,
+    "thumbnail": "assets/images/41.jpg"
+  },
+  {
+    "name": "Desert Ankle Boots",
+    "brand": "Clarks",
+    "category": "women",
+    "description": "Suede ankle boots with iconic crepe sole.",
+    "rating": 4.6,
+    "price": 150,
+    "stock": 35,
+    "thumbnail": "assets/images/42.jpg"
+  },
+  {
+    "name": "1460 Combat Boots",
+    "brand": "Dr. Martens",
+    "category": "men",
+    "description": "Classic 8-eye combat boots with air-cushioned sole.",
+    "rating": 4.7,
+    "price": 170,
+    "stock": 25,
+    "thumbnail": "assets/images/43.jpg"
+  },
+  {
+    "name": "Color-Block 990v6 Sneakers",
+    "brand": "New Balance",
+    "category": "kids",
+    "description": "Color-block sneakers designed for comfort and style.",
+    "rating": 4.9,
+    "price": 89.99,
+    "stock": 40,
+    "thumbnail": "assets/images/44.jpg"
+  },
+  {
+    "name": "Cloud 5 Waterproof Shoes",
+    "brand": "On Running",
+    "category": "sports",
+    "description": "Waterproof running shoes with CloudTec cushioning.",
+    "rating": 4.7,
+    "price": 169.99,
+    "stock": 45,
+    "thumbnail": "assets/images/45.jpg"
+  },
+  {
+    "name": "Nano-Spike Trail Runners",
+    "brand": "Patagonia",
+    "category": "men",
+    "description": "Trail runners with carbide spikes for icy terrain.",
+    "rating": 4.9,
+    "price": 229,
+    "stock": 20,
+    "thumbnail": "assets/images/46.jpg"
+  },
+  {
+    "name": "Glitter-Toe Play Sneakers",
+    "brand": "Skechers",
+    "category": "kids",
+    "description": "Fun sneakers with glitter toe design.",
+    "rating": 4.8,
+    "price": 45,
+    "stock": 15,
+    "thumbnail": "assets/images/47.jpg"
+  },
+  {
+    "name": "Water-Resistant Hiking Sandals",
+    "brand": "Columbia",
+    "category": "sports",
+    "description": "Open-toe hiking sandals with adjustable straps.",
+    "rating": 4.3,
+    "price": 85,
+    "stock": 25,
+    "thumbnail": "assets/images/48.jpg"
+  }
+]

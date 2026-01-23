@@ -1,0 +1,64 @@
+<app-navbar></app-navbar>
+
+
+
+<div class="product-container" *ngIf="product">
+    <section class="product-gallery">
+        <div class="main-image">
+            <img [src]="getImageUrl(product.thumbnail)" alt="Main product image of a red running shoe">
+        </div>
+        <div class="thumbnail-images">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=2070&auto=format&fit=crop"
+                alt="Thumbnail 1" class="active">
+            <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?q=80&w=2012&auto=format&fit=crop"
+                alt="Thumbnail 2">
+            <img src="https://images.unsplash.com/photo-1515955656352-a1fa3ffcd111?q=80&w=2070&auto=format&fit=crop"
+                alt="Thumbnail 3">
+            <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?q=80&w=1898&auto=format&fit=crop"
+                alt="Thumbnail 4">
+        </div>
+    </section>
+
+    <section class="product-details">
+        <p class="product-category">{{ product.category }}</p>
+        <h1 class="product-title">{{ product.name }}</h1>
+        <p class="product-price">₹{{product.price}}</p>
+        <p class="product-description">{{product.description}}</p>
+
+
+        <div class="options-group">
+            <h3>Size (US)</h3>
+            <div class="size-options">
+                <button class="size-button">8</button>
+                <button class="size-button">9</button>
+                <button class="size-button">10</button>
+                <button class="size-button">11</button>
+                <button class="size-button">12</button>
+            </div>
+        </div>
+
+        <div class="info-accordion">
+            <details>
+                <summary>Product Details</summary>
+                <div class="details-content">
+                    <p>Upper: Breathable Knit Mesh<br>Midsole: Ultra-Cushion Foam<br>Outsole: High-Traction Rubber</p>
+                </div>
+            </details>
+            <details>
+                <summary>Shipping & Returns</summary>
+                <div class="details-content">
+                    <p>Free standard shipping on all orders. Returns are accepted within 30 days of purchase. Please see
+                        our full policy for details.</p>
+                </div>
+            </details>
+        </div>
+
+        <button class="add-to-cart-btn" (click)="addToCart()">Add to Cart</button>
+    </section>
+</div>
+
+<div *ngIf="!product && !loading" class="text-center p-5">
+    <h2>Product not found</h2>
+</div>
+
+<app-footer></app-footer>
